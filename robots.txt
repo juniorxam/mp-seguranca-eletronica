@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mp-seguranca-eletronica.vercel.app/sitemap.xml
