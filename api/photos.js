@@ -6,7 +6,7 @@ export const config = {
   maxDuration: 15,
 };
 
-const categories = new Set(["cameras", "cerca-eletrica", "portao-eletronico"]);
+const categories = new Set(["cameras", "cerca-eletrica", "portao-eletronico", "concertina", "interfones"]);
 const prefixFor = (category) => `site-galeria/${category}/`;
 
 function isAuthorized(req) {
