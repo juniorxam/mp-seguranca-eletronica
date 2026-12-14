@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://mp-seguranca-eletronica.vercel.app/</loc>
-  </url>
+  <url><loc>https://mp-seguranca-eletronica.vercel.app/</loc></url>
+  <url><loc>https://mp-seguranca-eletronica.vercel.app/servicos/cameras/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://mp-seguranca-eletronica.vercel.app/servicos/cerca-eletrica/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://mp-seguranca-eletronica.vercel.app/servicos/portao-eletronico/</loc><lastmod>2026-12-14</lastmod></url>
 </urlset>
